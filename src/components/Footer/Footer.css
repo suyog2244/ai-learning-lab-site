@@ -19,10 +19,18 @@
   gap: 10px;
 }
 
-.footer-brand-logo {
-  height: 18px;
-  width: auto;
-  opacity: 0.8;
+.footer-brand-logo-text {
+  font-family: var(--font-brand);
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.footer-brand-divider {
+  width: 1px;
+  height: 16px;
+  background: var(--border-strong);
 }
 
 .footer-brand-title {

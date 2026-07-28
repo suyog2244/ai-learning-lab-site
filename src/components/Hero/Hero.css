@@ -10,7 +10,7 @@
   left: -100px;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(27, 77, 62, 0.08) 0%, rgba(16, 185, 129, 0.04) 50%, transparent 70%);
+  background: radial-gradient(circle, var(--accent-soft) 0%, rgba(16, 185, 129, 0.04) 50%, transparent 70%);
   filter: blur(40px);
   pointer-events: none;
   z-index: 0;
@@ -136,7 +136,7 @@
   align-items: center;
   gap: 8px;
   padding: 16px 26px;
-  background: #ffffff;
+  background: var(--surface);
   color: var(--text);
   font-size: 14px;
   font-weight: 500;
@@ -147,10 +147,11 @@
 }
 
 .hero-cta-secondary:hover {
+  background: var(--accent-soft);
   border-color: var(--accent);
   color: var(--accent);
   transform: translateY(-2px);
-  box-shadow: 0 4px 16px rgba(20, 20, 20, 0.06);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
 }
 
 .hero-highlights {
@@ -181,6 +182,10 @@
 }
 
 @media (max-width: 768px) {
+  .hero-neural-canvas {
+    display: none !important;
+  }
+
   .hero-root {
     padding: 44px 0 56px;
   }

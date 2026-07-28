@@ -41,7 +41,7 @@
   flex-direction: column;
   gap: 18px;
   margin-bottom: 40px;
-  background: #ffffff;
+  background: var(--surface);
   border: 1px solid var(--border);
   padding: 24px 28px;
   border-radius: var(--radius-md);
@@ -91,7 +91,7 @@
 
 .showcase-search-input:focus {
   border-color: var(--accent);
-  background: #ffffff;
+  background: var(--surface);
   box-shadow: 0 0 0 4px var(--accent-soft);
 }
 
@@ -133,7 +133,7 @@
 }
 
 .showcase-view-btn.active {
-  background: #ffffff;
+  background: var(--surface);
   color: var(--accent);
   font-weight: 600;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
@@ -207,7 +207,7 @@
 
 /* Creative Card Styles */
 .project-card-item {
-  background: #ffffff;
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 32px;
@@ -235,8 +235,8 @@
 
 .project-card-item:hover {
   transform: translateY(-4px) scale(1.01);
-  box-shadow: 0 12px 36px rgba(20, 20, 20, 0.08), 0 2px 8px rgba(27, 77, 62, 0.06);
-  border-color: rgba(27, 77, 62, 0.25);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--border-strong);
 }
 
 .project-card-item:hover::before {
@@ -354,7 +354,7 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--accent);
-  background: rgba(27, 77, 62, 0.06);
+  background: var(--accent-soft);
   padding: 4px 9px;
   border-radius: 4px;
 }
@@ -418,7 +418,7 @@
 .showcase-empty {
   text-align: center;
   padding: 64px 24px;
-  background: #ffffff;
+  background: var(--surface);
   border: 1px dashed var(--border-strong);
   border-radius: var(--radius-md);
   color: var(--text-muted);
@@ -451,7 +451,7 @@
   }
 
   .showcase-view-switch {
-    justify-content: center;
+    display: none;
   }
 
   .project-card-item {

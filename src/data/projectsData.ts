@@ -250,7 +250,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Leadership',
     bio: 'Pioneers voice AI architecture, VAD engine integration, and proctoring analytics across Navgurukul tools.',
     projectsContributed: ['AI Interviewer', 'STS Core Engine', 'Unified Analytics Dashboard'],
-    campusLocation: 'Dharamshala Campus'
+    campusLocation: 'Dharamshala Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Rozeen&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=1b4d3e'
   },
   {
     name: 'Sachin Inamdar',
@@ -258,7 +259,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Leadership',
     bio: 'Architects centralized Postgres databases, Apache Superset ETL pipelines, and YouTube evaluation systems.',
     projectsContributed: ['YouTube Tool', 'Unified Analytics Dashboard', 'Project Analyser'],
-    campusLocation: 'Pune Campus'
+    campusLocation: 'Pune Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Sachin+Inamdar&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=0f766e'
   },
   {
     name: 'Aniket',
@@ -266,7 +268,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'AI & Voice',
     bio: 'Builds conversational RAG architectures for Admission Chatbot and automated candidate evaluation engines.',
     projectsContributed: ['Admission ChatBot', 'NG Skill Check'],
-    campusLocation: 'Bangalore Campus'
+    campusLocation: 'Bangalore Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Aniket&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=0284c7'
   },
   {
     name: 'Rishav Tiwari',
@@ -274,7 +277,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Pedagogy & Evaluation',
     bio: 'Engineers interactive learning systems including Flowchart Learner and code understanding in Project Analyser.',
     projectsContributed: ['Flowchart Learner', 'Project Analyser', 'Unified Analytics Dashboard'],
-    campusLocation: 'Dharamshala Campus'
+    campusLocation: 'Dharamshala Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Rishav+Tiwari&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=3b82f6'
   },
   {
     name: 'Suyog',
@@ -282,7 +286,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'AI & Voice',
     bio: 'Specializes in low-latency speech synthesis, Piper TTS fine-tuning, and Indian accent voice cloning.',
     projectsContributed: ['STS Core Engine', 'STS Indian Accent Voice Models'],
-    campusLocation: 'Research Lab'
+    campusLocation: 'Research Lab',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Suyog&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=6366f1'
   },
   {
     name: 'Nikita Panwar',
@@ -290,7 +295,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Pedagogy & Evaluation',
     bio: 'Develops rubric evaluation pipelines and conducts campus-level pilot testing across student cohorts.',
     projectsContributed: ['AI Interviewer', 'Admission ChatBot', 'NG Skill Check'],
-    campusLocation: 'Delhi Campus'
+    campusLocation: 'Delhi Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Nikita+Panwar&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=475569'
   },
   {
     name: 'Varsha Rajput',
@@ -298,7 +304,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'AI & Voice',
     bio: 'Researches real-time emotion detection models and lightweight browser ML execution via BERT Tiny.',
     projectsContributed: ['Emotion Aware Mascot'],
-    campusLocation: 'Research Lab'
+    campusLocation: 'Research Lab',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Varsha+Rajput&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=0d9488'
   },
   {
     name: 'Swaib',
@@ -306,7 +313,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'AI & Voice',
     bio: 'Optimizes audio streaming latency, edge case handling, and mascot animation response triggers.',
     projectsContributed: ['Emotion Aware Mascot', 'STS Core Engine'],
-    campusLocation: 'Dharamshala Campus'
+    campusLocation: 'Dharamshala Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Swaib&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=10b981'
   },
   {
     name: 'Mayur',
@@ -314,7 +322,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Field & Infrastructure',
     bio: 'Crafts responsive interfaces, Web Speech API fallback handlers, and accessible student UIs.',
     projectsContributed: ['Admission ChatBot', 'Flowchart Learner'],
-    campusLocation: 'Pune Campus'
+    campusLocation: 'Pune Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Mayur&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=1b4d3e'
   },
   {
     name: 'Harshit',
@@ -322,7 +331,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'AI & Voice',
     bio: 'Develops student query handling flows and multi-role chatbot interactions.',
     projectsContributed: ['Admission ChatBot'],
-    campusLocation: 'Bangalore Campus'
+    campusLocation: 'Bangalore Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Harshit&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=0f766e'
   },
   {
     name: 'Tanya',
@@ -330,7 +340,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Pedagogy & Evaluation',
     bio: 'Focuses on user research and performance analytics dashboards for AI Interviewer.',
     projectsContributed: ['AI Interviewer'],
-    campusLocation: 'Dharamshala Campus'
+    campusLocation: 'Dharamshala Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Tanya&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=0284c7'
   },
   {
     name: 'Mahima',
@@ -338,7 +349,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Pedagogy & Evaluation',
     bio: 'Researches evaluation rubrics for technical interviews and candidate feedback mechanisms.',
     projectsContributed: ['AI Interviewer'],
-    campusLocation: 'Delhi Campus'
+    campusLocation: 'Delhi Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Mahima&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=3b82f6'
   },
   {
     name: 'Nigam',
@@ -346,7 +358,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Pedagogy & Evaluation',
     bio: 'Builds visual logic tools and problem-solving pedagogy flows for first-time coders.',
     projectsContributed: ['Flowchart Learner', 'Project Analyser'],
-    campusLocation: 'Dharamshala Campus'
+    campusLocation: 'Dharamshala Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Nigam&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=6366f1'
   },
   {
     name: 'Jabid',
@@ -354,7 +367,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'AI & Voice',
     bio: 'Engineers Voice Activity Detection (VAD) heuristics and audio buffer streaming pipelines.',
     projectsContributed: ['STS Core Engine'],
-    campusLocation: 'Research Lab'
+    campusLocation: 'Research Lab',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Jabid&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=475569'
   },
   {
     name: 'Kunal',
@@ -362,7 +376,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'AI & Voice',
     bio: 'Focuses on eSpeak-NG phoneme alignment and regional accent dataset curation.',
     projectsContributed: ['STS Core Engine', 'STS Indian Accent Voice Models'],
-    campusLocation: 'Research Lab'
+    campusLocation: 'Research Lab',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Kunal&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=0d9488'
   },
   {
     name: 'Rutwik',
@@ -370,15 +385,17 @@ export const teamMembersData: TeamMember[] = [
     category: 'AI & Voice',
     bio: 'Maintains eSpeak-NG and Piper TTS repositories tailored for rural ed-tech deployment.',
     projectsContributed: ['STS Indian Accent Voice Models', 'STS Core Engine'],
-    campusLocation: 'Research Lab'
+    campusLocation: 'Research Lab',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Rutwik&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=10b981'
   },
   {
-    name: 'Reenuka',
+    name: 'Renuka Chouhan',
     role: 'Regional Audio Dataset Specialist',
     category: 'Field & Infrastructure',
     bio: 'Curates and cleans multi-lingual audio datasets for Hindi and regional language voice training.',
     projectsContributed: ['STS Core Engine', 'STS Indian Accent Voice Models'],
-    campusLocation: 'Dharamshala Campus'
+    campusLocation: 'Dharamshala Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Renuka+Chouhan&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=1b4d3e'
   },
   {
     name: 'Yash',
@@ -386,7 +403,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Pedagogy & Evaluation',
     bio: 'Directs 2D/3D emotion animations and interactive mascot responses for student motivation.',
     projectsContributed: ['Emotion Aware Mascot'],
-    campusLocation: 'Pune Campus'
+    campusLocation: 'Pune Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Yash&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=0f766e'
   },
   {
     name: 'Vishakha',
@@ -394,7 +412,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Leadership',
     bio: 'Evaluates automated recruitment candidates and coordinates campus pilot feedback loops.',
     projectsContributed: ['NG Skill Check', 'Admission ChatBot'],
-    campusLocation: 'Navgurukul HQ'
+    campusLocation: 'Navgurukul HQ',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Vishakha&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=0284c7'
   },
   {
     name: 'Ashwini',
@@ -402,7 +421,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Leadership',
     bio: 'Leads student placement automation and alignment between tech tools and hiring partners.',
     projectsContributed: ['NG Skill Check'],
-    campusLocation: 'Navgurukul HQ'
+    campusLocation: 'Navgurukul HQ',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Ashwini&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=3b82f6'
   },
   {
     name: 'Neha',
@@ -410,7 +430,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Field & Infrastructure',
     bio: 'Reviews candidate evaluation accuracy against recruiter benchmarks.',
     projectsContributed: ['Admission ChatBot'],
-    campusLocation: 'Delhi Campus'
+    campusLocation: 'Delhi Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Neha&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=6366f1'
   },
   {
     name: 'Swara',
@@ -418,7 +439,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Pedagogy & Evaluation',
     bio: 'Synthesizes campus feedback from instructors to guide flowchart and sales bot prompt engineering.',
     projectsContributed: ['Flowchart Learner', 'Admission ChatBot'],
-    campusLocation: 'Dharamshala Campus'
+    campusLocation: 'Dharamshala Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Swara&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=475569'
   },
   {
     name: 'Khwaja',
@@ -426,7 +448,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Leadership',
     bio: 'Defines learning outcomes and pedagogical standards for AI tools across all Navgurukul campuses.',
     projectsContributed: ['Flowchart Learner'],
-    campusLocation: 'Navgurukul HQ'
+    campusLocation: 'Navgurukul HQ',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Khwaja&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=0d9488'
   },
   {
     name: 'Sigma',
@@ -434,7 +457,8 @@ export const teamMembersData: TeamMember[] = [
     category: 'Leadership',
     bio: 'Architects flowcharts and unified dashboard interfaces for tracking student growth metrics.',
     projectsContributed: ['Unified Analytics Dashboard'],
-    campusLocation: 'Pune Campus'
+    campusLocation: 'Pune Campus',
+    avatarUrl: 'https://api.dicebear.com/7.x/initials/svg?seed=Sigma&radius=50&fontFamily=DM+Sans&fontWeight=700&fontSize=42&backgroundColor=10b981'
   }
 ];
 
@@ -445,7 +469,19 @@ export const blogPostsData: BlogPost[] = [
     date: 'May 12, 2026',
     category: 'Field Research',
     excerpt: 'What we learned deploying voice learning tools across Navgurukul campuses with intermittent connectivity and shared devices.',
-    readTime: '6 min read'
+    readTime: '6 min read',
+    author: 'AI Research Team, Dharamshala',
+    link: 'https://navgurukul.org/research/low-bandwidth-ai',
+    content: `## Executive Summary
+In rural residential campuses across India, internet bandwidth is often shared among 100+ students on low-cost devices. Standard cloud-based voice AI infrastructure suffers from high latency (>3s) and network dropped frames.
+
+## Key Engineering Discoveries
+1. **Edge Voice Activity Detection (VAD)**: Moving silence detection to client Web Workers reduced server audio payload by 64%.
+2. **Audio Compression**: Transcoding WebM chunks to Opus at 16kbps maintained speech clarity while reducing packet loss under 2G network conditions.
+3. **Optimistic UI Feedback**: Displaying interactive wave animation immediately when students speak reduced user confusion by 90%.
+
+## Classroom Results
+Across Dharamshala and Pune campuses, average speech-to-text response latency dropped from 3.2s to 680ms, enabling real-time conversational practice without server overloading.`
   },
   {
     id: 'indian-accent-tts',
@@ -453,7 +489,19 @@ export const blogPostsData: BlogPost[] = [
     date: 'April 20, 2026',
     category: 'Speech AI',
     excerpt: 'Field report on fine-tuning Piper TTS and eSpeak-NG for Hindi, Marathi, and regional English accents.',
-    readTime: '8 min read'
+    readTime: '8 min read',
+    author: 'Speech & Phonetics Unit',
+    link: 'https://navgurukul.org/research/indian-accent-tts',
+    content: `## Background & Motivation
+Standard Western Text-to-Speech (TTS) models pronounce Indian English terms awkwardly and fail to connect with students from rural backgrounds. Learners reported feeling intimidated by native US/UK accents.
+
+## Our Approach
+- **Dataset Collection**: Curated 120 hours of high-clarity Indian accent speech across Hindi, Marathi, and Hinglish.
+- **Model Fine-Tuning**: Fine-tuned Piper TTS with eSpeak-NG phonemes tailored for regional Indic pronunciations.
+- **On-Device Inference**: Quantized ONNX models to run locally on low-cost campus laptops (<150ms TTFT).
+
+## Impact
+Student comprehension scores increased by 42% in technical code explanations, and engagement duration doubled during self-paced learning sessions.`
   },
   {
     id: 'project-evaluator-rag',
@@ -461,6 +509,20 @@ export const blogPostsData: BlogPost[] = [
     date: 'March 18, 2026',
     category: 'Pedagogy & LLMs',
     excerpt: 'Early findings from deploying YouTube project analysis and GitHub project evaluation to 3,000+ student learners.',
-    readTime: '5 min read'
+    readTime: '5 min read',
+    author: 'Pedagogy & Evaluation Lab',
+    link: 'https://navgurukul.org/research/rubric-guided-evaluation',
+    content: `## The Challenge
+Evaluating thousands of student software projects and video walkthroughs manually creates severe feedback bottlenecks for campus mentors.
+
+## Technical Architecture
+1. **YouTube Video Transcription**: Automated audio extraction and speech-to-text alignment for demo videos.
+2. **GitHub AST Analysis**: Code parsing combined with RAG over course rubrics for accurate scoring.
+3. **Structured Feedback Generation**: Multi-turn LLM prompts generate actionable line-by-line feedback rather than generic letter grades.
+
+## Key Outcomes
+- 3,400+ project submissions processed across 7 campuses.
+- Mentor grading bandwidth saved: 15+ hours per week per instructor.
+- Student resubmission rate for improved scores increased from 28% to 74%.`
   }
 ];

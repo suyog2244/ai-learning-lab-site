@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'Samarkan';
+  src: url('./assets/fonts/Samarkan.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #f8f7f4;
   --bg-subtle: #f0efe9;
@@ -10,6 +18,7 @@
   --accent-hover: #153d31;
   --border: rgba(20, 20, 20, 0.08);
   --border-strong: rgba(20, 20, 20, 0.14);
+  --header-bg: rgba(248, 247, 244, 0.92);
   --header-height: 72px;
   --shadow-soft: 0 2px 4px rgba(20, 20, 20, 0.03), 0 8px 24px rgba(20, 20, 20, 0.04);
   --shadow-hover: 0 4px 8px rgba(20, 20, 20, 0.04), 0 16px 40px rgba(20, 20, 20, 0.08);
@@ -20,6 +29,7 @@
 
   --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
   --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-brand: 'Samarkan', Georgia, serif;
 
   font-family: var(--font-sans);
   font-size: 16px;
@@ -31,6 +41,24 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme="dark"] {
+  --bg: #090a0f;
+  --bg-subtle: #12141d;
+  --surface: #161924;
+  --surface-hover: #1f2333;
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-subtle: #64748b;
+  --accent: #10b981;
+  --accent-soft: rgba(16, 185, 129, 0.12);
+  --accent-hover: #34d399;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.15);
+  --header-bg: rgba(9, 10, 15, 0.90);
+  --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.65), 0 0 24px rgba(16, 185, 129, 0.14);
 }
 
 *,
@@ -53,9 +81,10 @@ body {
   margin: 0;
   padding: 0;
   background:
-    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(27, 77, 62, 0.06), transparent),
+    radial-gradient(ellipse 80% 50% at 50% -10%, var(--accent-soft), transparent),
     var(--bg);
   min-height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 #root {
@@ -74,4 +103,23 @@ button {
 ::selection {
   background: var(--accent-soft);
   color: var(--accent);
+}
+
+/* NavGurukul brand typography */
+.brand-nav {
+  color: #1b4d3e;
+  transition: color 0.25s ease;
+}
+
+.brand-gurukul {
+  color: #1b4d3e;
+  transition: color 0.25s ease;
+}
+
+[data-theme="dark"] .brand-nav {
+  color: #10b981;
+}
+
+[data-theme="dark"] .brand-gurukul {
+  color: #f8fafc;
 }

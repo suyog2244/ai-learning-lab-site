@@ -13,7 +13,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick, onMissionClick }) =>
       
       <div className="hero-content">
         <div className="hero-eyebrow-wrapper">
-          <span className="hero-eyebrow">Navgurukul Research Unit</span>
+          <span className="hero-eyebrow">NavGurukul Research Unit</span>
           <span className="hero-live-indicator">
             <span className="hero-live-dot" />
             Active Campus Deployment
