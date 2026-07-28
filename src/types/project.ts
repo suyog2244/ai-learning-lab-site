@@ -39,6 +39,7 @@ export interface TeamMember {
   bio: string;
   projectsContributed: string[];
   campusLocation?: string;
+  avatarUrl?: string;
 }
 
 export interface BlogPost {
@@ -48,4 +49,7 @@ export interface BlogPost {
   category: string;
   excerpt: string;
   readTime: string;
+  content?: string;
+  link?: string;
+  author?: string;
 }

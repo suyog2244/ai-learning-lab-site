@@ -1,6 +1,6 @@
 .metrics-root {
   margin: 32px 0 52px;
-  background: #ffffff;
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 28px 36px;

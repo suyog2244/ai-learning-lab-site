@@ -1,5 +1,4 @@
 import React from 'react';
-import ngLogo from '../../assets/ng-logo-horizontal.png';
 import type { SectionId } from '../Header/Header';
 import './Footer.css';
 
@@ -12,8 +11,12 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
     <footer className="footer-root">
       <div className="footer-top">
         <div className="footer-brand-group">
-          <img src={ngLogo} alt="Navgurukul" className="footer-brand-logo" />
-          <h3 className="footer-brand-title">Navgurukul AI Learning Labs</h3>
+          <span className="footer-brand-logo-text">
+            <span className="brand-nav">Nav</span>
+            <span className="brand-gurukul">Gurukul</span>
+          </span>
+          <span className="footer-brand-divider" />
+          <h3 className="footer-brand-title">AI Learning Labs</h3>
         </div>
 
         <nav className="footer-nav-links" aria-label="Footer Navigation">

@@ -18,6 +18,25 @@ import './App.css';
 export function App() {
   const [activeSection, setActiveSection] = useState<SectionId>('home');
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const [isDark, setIsDark] = useState<boolean>(() => {
+    const saved = localStorage.getItem('ng_theme');
+    if (saved) return saved === 'dark';
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  });
+
+  useEffect(() => {
+    if (isDark) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      localStorage.setItem('ng_theme', 'dark');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+      localStorage.setItem('ng_theme', 'light');
+    }
+  }, [isDark]);
+
+  const toggleTheme = () => {
+    setIsDark((prev) => !prev);
+  };
 
   const scrollTo = (sectionId: SectionId) => {
     setActiveSection(sectionId);
@@ -54,6 +73,8 @@ export function App() {
       <Header
         activeSection={activeSection}
         onNavigate={scrollTo}
+        isDark={isDark}
+        onToggleTheme={toggleTheme}
       />
 
       <div className="site-wrapper">
