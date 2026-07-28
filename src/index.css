@@ -9,17 +9,17 @@
   --accent-soft: rgba(27, 77, 62, 0.08);
   --accent-hover: #153d31;
   --border: rgba(20, 20, 20, 0.08);
-  --border-strong: rgba(20, 20, 20, 0.12);
-  --header-height: 76px;
-  --shadow-soft: 0 1px 2px rgba(20, 20, 20, 0.04), 0 8px 24px rgba(20, 20, 20, 0.04);
-  --shadow-hover: 0 2px 4px rgba(20, 20, 20, 0.04), 0 16px 40px rgba(20, 20, 20, 0.07);
+  --border-strong: rgba(20, 20, 20, 0.14);
+  --header-height: 72px;
+  --shadow-soft: 0 2px 4px rgba(20, 20, 20, 0.03), 0 8px 24px rgba(20, 20, 20, 0.04);
+  --shadow-hover: 0 4px 8px rgba(20, 20, 20, 0.04), 0 16px 40px rgba(20, 20, 20, 0.08);
   --radius-sm: 10px;
-  --radius-md: 14px;
+  --radius-md: 16px;
   --radius-full: 999px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 
   --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
-  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
 
   font-family: var(--font-sans);
   font-size: 16px;
@@ -51,13 +51,15 @@ html {
 
 body {
   margin: 0;
+  padding: 0;
   background:
-    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(27, 77, 62, 0.05), transparent),
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(27, 77, 62, 0.06), transparent),
     var(--bg);
+  min-height: 100vh;
 }
 
 #root {
-  min-height: 100svh;
+  min-height: 100vh;
 }
 
 a {
